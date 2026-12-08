@@ -82,14 +82,13 @@
       "index": "03",
       "eyebrow": "PHOTOGRAPHY / 摄影画廊",
       "title": "被光线留下的一百一十一个瞬间。",
-      "desc": "人像、风光、城市与胶片。点击任意画面进入大图浏览，左右切换时会触发一次轻微的化尘转场。",
+      "desc": "人像、风光与胶片。点击任意画面进入大图浏览，左右切换时会触发一次轻微的化尘转场。",
       "hint": "点击放大",
       "framesLabel": "FRAMES",
       "filters": {
         "all": "全部",
         "portrait": "人像",
         "landscape": "风光",
-        "city": "城市",
         "film": "乱七八糟"
       }
     },
@@ -136,7 +135,7 @@
       "key": "photography",
       "label": "摄影作品",
       "en": "Photography",
-      "desc": "人像、风光、城市与乱七八糟纪实，共 111 组精选影像。",
+      "desc": "人像、风光与乱七八糟纪实，共 111 组精选影像。",
       "enterLabel": "进入摄影作品",
       "tone": "light",
       "art": {
@@ -167,10 +166,6 @@
         {
           "name": "风光 · 31 组",
           "meta": "LANDSCAPE"
-        },
-        {
-          "name": "城市 · 0 组",
-          "meta": "CITY"
         },
         {
           "name": "乱七八糟 · 6 组",
@@ -1449,7 +1444,7 @@
       "id": "d2",
       "icon": "file",
       "title": "个人简历 PDF",
-      "meta": "PDF · 1.2 MB",
+      "meta": "PDF · 388 KB",
       "desc": "完整工作经历、合作品牌、设备清单与联系方式。",
       "href": "/download/resume.pdf",
       "action": "下载简历"
