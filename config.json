@@ -82,7 +82,7 @@
       "index": "03",
       "eyebrow": "PHOTOGRAPHY / 摄影画廊",
       "title": "被光线留下的一百一十一个瞬间。",
-      "desc": "人像、风光与胶片。点击任意画面进入大图浏览，左右切换时会触发一次轻微的化尘转场。",
+      "desc": "人像、风光与胶片。点击任意画面进入大图浏览，左右切换查看。",
       "hint": "点击放大",
       "framesLabel": "FRAMES",
       "filters": {
@@ -127,8 +127,8 @@
     "sizeLabel": "尺寸",
     "idLabel": "编号",
     "idPrefix": "CY-",
-    "loading": "正在加载化尘查看器…",
-    "hint": "← → 切换 · Esc 关闭 · 切换时触发一次化尘"
+    "loading": "正在加载大图…",
+    "hint": "← → 切换 · Esc 关闭"
   },
   "folders": [
     {
