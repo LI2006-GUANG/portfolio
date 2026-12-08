@@ -1,0 +1,12 @@
+node_modules
+dist
+.vite
+.env
+.env.local
+*.local
+*.log
+.DS_Store
+Thumbs.db
+_chrome-*
+_chrome-verify
+_tmp_dl
