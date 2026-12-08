@@ -1415,19 +1415,11 @@
   "videos": [
     {
       "id": "v1",
-      "bvid": "BV1xx411c7mD",
+      "bvid": "BV1KuT761EYS",
       "title": "《潮汐线》品牌概念短片",
       "meta": "2025 · 03:42 · 导演 / 摄影 / 调色",
       "desc": "为独立服饰品牌拍摄的海岸概念片。以潮汐的进退对应面料与身体的呼吸，全片自然光拍摄，DaVinci 完成青蓝冷调统一。",
       "download": "/download/film-tide.mp4"
-    },
-    {
-      "id": "v2",
-      "bvid": "BV1xx411c7mD",
-      "title": "《城市夜行》旅拍纪录",
-      "meta": "2024 · 06:18 · 摄影 / 剪辑",
-      "desc": "连续七个夜晚记录城市收工后的另一面。手持跟拍与延时段落交替，保留环境声与霓虹的真实质感。",
-      "download": "/download/film-night.mp4"
     }
   ],
   "downloads": [
