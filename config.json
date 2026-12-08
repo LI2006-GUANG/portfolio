@@ -1441,15 +1441,6 @@
       "action": "下载压缩包"
     },
     {
-      "id": "d2",
-      "icon": "file",
-      "title": "个人简历 PDF",
-      "meta": "PDF · 388 KB",
-      "desc": "完整工作经历、合作品牌、设备清单与联系方式。",
-      "href": "/download/resume.pdf",
-      "action": "下载简历"
-    },
-    {
       "id": "d3",
       "icon": "layers",
       "title": "青蓝调色预设包",
