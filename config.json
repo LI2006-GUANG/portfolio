@@ -161,15 +161,15 @@
       "target": "gallery",
       "files": [
         {
-          "name": "人像 · 9 组",
+          "name": "人像 · 3 组",
           "meta": "PORTRAIT"
         },
         {
-          "name": "风光 · 6 组",
+          "name": "风光 · 2 组",
           "meta": "LANDSCAPE"
         },
         {
-          "name": "城市 · 5 组",
+          "name": "城市 · 2 组",
           "meta": "CITY"
         }
       ]
